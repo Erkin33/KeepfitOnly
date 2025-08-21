@@ -87,7 +87,8 @@ export default function MainItems(){
           max-[480px]:h-[30px]
         "
       >
-        <img
+        <a href="#">
+          <img
           src="/Main/MainLogo.svg"
           alt="Logo"
           className="
@@ -98,6 +99,7 @@ export default function MainItems(){
             max-[480px]:w-[54px] max-[480px]:h-[24px]
           "
         />
+        </a>
 
         {/* Десктоп-меню */}
         <nav
@@ -148,7 +150,7 @@ export default function MainItems(){
           "
         >
           <a
-            href="#"
+            href="https://t.me/keepfitonly"
             className="
               font-semibold text-[14px] text-[#000000]
               max-[1440px]:text-[13px]
@@ -223,7 +225,7 @@ export default function MainItems(){
               max-[480px]:text-[28px]
             "
           >
-            Elevate your workout
+            Only Real Workouts!
           </h1>
 
           <p
@@ -236,7 +238,7 @@ export default function MainItems(){
               max-[640px]:text-[14px]
             "
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+            Join KEEPFITONLY for exclusive workouts — at home or in the gym.
           </p>
         </div>
 
@@ -249,7 +251,7 @@ export default function MainItems(){
           "
         >
           <a
-            href="#"
+            href="https://t.me/keepfitonly"
             className="
               rounded-[8px] w-full h-[44px] font-semibold text-[14px] flex justify-center items-center
               bg-[#FFFFFF] text-[#212121] tracking-[0.2px] leading-[140%]
@@ -259,7 +261,7 @@ export default function MainItems(){
               max-[640px]:text-[14px] max-[640px]:h-[42px]
             "
           >
-            Get Started
+            Join Now
           </a>
 
           <div
@@ -272,9 +274,9 @@ export default function MainItems(){
               max-[480px]:w-full max-[480px]:justify-start max-[480px]:gap-[20px]
             "
           >
-            <img src="/Icons/Twitter.svg" alt="Twitter" className="w-[18.56px] h-[18.56px] max-[1440px]:w-[18px] max-[1440px]:h-[18px] max-[1024px]:w-[20px] max-[1024px]:h-[20px] max-[640px]:w-[22px] max-[640px]:h-[22px]" />
-            <img src="/Icons/Facebook.svg" alt="Facebook" className="w-[18.56px] h-[18.56px] max-[1440px]:w-[18px] max-[1440px]:h-[18px] max-[1024px]:w-[20px] max-[1024px]:h-[20px] max-[640px]:w-[22px] max-[640px]:h-[22px]" />
-            <img src="/Icons/Instagram.svg" alt="Instagram" className="w-[18.56px] h-[18.56px] max-[1440px]:w-[18px] max-[1440px]:h-[18px] max-[1024px]:w-[20px] max-[1024px]:h-[20px] max-[640px]:w-[22px] max-[640px]:h-[22px]" />
+            {/* <img src="/Icons/Twitter.svg" alt="Twitter" className="w-[18.56px] h-[18.56px] max-[1440px]:w-[18px] max-[1440px]:h-[18px] max-[1024px]:w-[20px] max-[1024px]:h-[20px] max-[640px]:w-[22px] max-[640px]:h-[22px]" /> */}
+            {/* <img src="/Icons/Facebook.svg" alt="Facebook" className="w-[18.56px] h-[18.56px] max-[1440px]:w-[18px] max-[1440px]:h-[18px] max-[1024px]:w-[20px] max-[1024px]:h-[20px] max-[640px]:w-[22px] max-[640px]:h-[22px]" /> */}
+            <a href="https://www.instagram.com/keepfit_with_us/"><img src="/Icons/Instagram.svg" alt="Instagram" className="w-[18.56px] h-[18.56px] max-[1440px]:w-[18px] max-[1440px]:h-[18px] max-[1024px]:w-[20px] max-[1024px]:h-[20px] max-[640px]:w-[22px] max-[640px]:h-[22px]" /></a>
           </div>
         </div>
       </div>

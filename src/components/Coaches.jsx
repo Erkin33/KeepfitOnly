@@ -87,7 +87,7 @@ export default function Coaches() {
                   max-[640px]:text-[16px]
                 "
               >
-                Are you looking for a Mentor?
+                Looking for the Right Mentor?
               </span>
               <h3
                 className="
@@ -98,7 +98,7 @@ export default function Coaches() {
                   max-[640px]:text-[28px]
                 "
               >
-                Coaches
+                Our Coaches
               </h3>
             </div>
 
@@ -111,10 +111,7 @@ export default function Coaches() {
                 max-[640px]:text-[14px]
               "
             >
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-              tempor incididunt ut labore et. Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et. Lorem
-              ipsum dolor sit ...
+              Our certified coaches are here to guide you every step of the way — whether you train at home or in the gym. With personalized programs and real experience, they’ll help you achieve results faster and safer.
             </p>
           </div>
 

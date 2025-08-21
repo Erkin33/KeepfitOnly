@@ -2,16 +2,16 @@ export default function Footer() {
   const menu = [
     {
       Name: "Quick Links",
-      items: [{ link: "Home" }, { link: "About Us" }, { link: "Services" }, { link: "Contact" }],
+      items: [{ link: "Home", href: "#" }, { link: "About Us", href:"#About" }, { link: "Services", href: "#Services" }, { link: "Contact", href:"#Contact" }],
     },
-    {
-      Name: "Quick Links",
-      items: [{ link: "Home" }, { link: "About Us" }, { link: "Services" }, { link: "Contact" }],
-    },
-    {
-      Name: "Quick Links",
-      items: [{ link: "Home" }, { link: "About Us" }, { link: "Services" }, { link: "Contact" }],
-    },
+    // {
+    //   Name: "Quick Links",
+    //   items: [{ link: "Home", href: "#" }, { link: "About Us", href:"#About" }, { link: "Services", href: "#Services" }, { link: "Contact", href:"#Contact" }],
+    // },
+    // {
+    //   Name: "Quick Links",
+    //   items: [{ link: "Home", href: "#" }, { link: "About Us", href:"#About" }, { link: "Services", href: "#Services" }, { link: "Contact", href:"#Contact" }],
+    // },
   ];
 
   const year = new Date().getFullYear();
@@ -44,7 +44,8 @@ export default function Footer() {
               loading="lazy"
             />
             <p className="opacity-80 text-[#212121] tracking-[0.2px] leading-[140%] text-[18px] font-normal max-[768px]:text-[16px] max-[480px]:text-[14px]">
-              Recusandae quos nesciunt veniam eum quia
+              Train hard. Stay consistent.  
+Join our fitness community today.
             </p>
             <a
               href="mailto:shaikhsaad256@gmail.com"
@@ -55,18 +56,12 @@ export default function Footer() {
                 max-[480px]:text-[14px]
               "
             >
-              shaikhsaad256@gmail.com
+              erkinbojurmanov3@gmail.com
             </a>
 
             {/* Social */}
             <div className="flex items-center gap-x-[27px] opacity-80 max-[768px]:justify-center">
-              <a href="#" aria-label="Facebook" className="w-[24px] h-[24px] flex items-center justify-center hover:opacity-100 transition-opacity">
-                <img src="/Icons/FacebookDark.svg" alt="" className="w-full h-full object-contain" />
-              </a>
-              <a href="#" aria-label="Twitter" className="w-[24px] h-[24px] flex items-center justify-center hover:opacity-100 transition-opacity">
-                <img src="/Icons/TwitterDark.svg" alt="" className="w-full h-full object-contain" />
-              </a>
-              <a href="#" aria-label="Instagram" className="w-[24px] h-[24px] flex items-center justify-center hover:opacity-100 transition-opacity">
+              <a href="https://www.instagram.com/keepfit_with_us/" aria-label="Instagram" className="w-[24px] h-[24px] flex items-center justify-center hover:opacity-100 transition-opacity">
                 <img src="/Icons/DarkInstagram.svg" alt="" className="w-full h-full object-contain" />
               </a>
             </div>
@@ -84,7 +79,7 @@ export default function Footer() {
                 {menuItem.items.map((links, idx) => (
                   <li key={idx}>
                     <a
-                      href="#"
+                      href={links.href}
                       className="
                         hover:text-[#000000] transition-colors
                         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#212121] focus-visible:ring-offset-2 rounded

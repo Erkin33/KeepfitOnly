@@ -6,43 +6,41 @@ export default function PricingPlan() {
   const planMonthly = [
     {
       Name: "Beginner Plan",
-      Cost: "10$",
+      Cost: "20$",
       Period: "Month",
       Info:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ",
+        "Perfect for those starting their fitness journey.",
       text: [
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
+        { info: "Access to basic workout programs" },
+        { info: "Home & gym training routines" },
+        { info: "Weekly progress tips" },
+        { info: "Community support" },
       ],
     },
     {
       Name: "Premium Plan",
-      Cost: "15$",
+      Cost: "50$",
       Period: "Month",
       Info:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ",
+        "For those ready to push beyond limits",
       text: [
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
+        { info: "All Beginner features" },
+        { info: "Advanced workout programs" },
+        { info: "Nutrition & meal suggestions" },
+        { info: "Priority trainer support" },
       ],
     },
     {
       Name: "King Plan",
-      Cost: "20$",
+      Cost: "100$",
       Period: "Month",
       Info:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ",
+        "Ultimate package for maximum results.",
       text: [
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
-        { info: "Lorem ipsum dolor sit amet" },
+        { info: "All Premium features" },
+        { info: "1-on-1 coaching sessions" },
+        { info: "Personalized training plan" },
+        { info: "Exclusive content & challenges" },
       ],
     },
   ];

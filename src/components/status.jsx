@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 
 export default function Status() {
   const stats = [
-    { number: "5+",   text: "Years of Service" },
-    { number: "10+",  text: "Certified Trainers" },
-    { number: "786+", text: "Happy Members" },
-    { number: "95%",  text: "Customer Satisfaction" },
+    { number: "1+",   text: "Years of Experience" },
+    { number: "3+",  text: "Professional Coaches" },
+    { number: "30+", text: "Active Members" },
+    { number: "90%",  text: "Satisfaction Rate" },
   ];
 
   return (

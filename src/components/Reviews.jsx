@@ -15,7 +15,6 @@ export default function ReviewsSection() {
   ];
 
   const reviews = [
-    { name: "Kerry Rohan", rating: 4, text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
     { name: "Jane Cooper", rating: 5, text: "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat." },
     { name: "Devon Lane", rating: 4, text: "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur." },
     { name: "Eleanor Pena", rating: 5, text: "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." },
@@ -104,7 +103,7 @@ export default function ReviewsSection() {
             "
           >
             <span className="text-[#FFFFFF] tracking-[0.2px] leading-[140%] text-[16px] font-bold">
-              + Your Opinions
+              <a href="https://t.me/keepfitonly">+ Your Opinions</a>
             </span>
           </button>
         </div>

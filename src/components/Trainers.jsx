@@ -42,8 +42,7 @@ export default function OurTrainers() {
               max-[640px]:text-[14px]
             "
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-            tempor incididunt ut labore et
+            Behind every transformation is a mentor who believes in you. Our trainers don’t just guide — they inspire, challenge, and support you through every step of your fitness journey.
           </p>
         </div>
 

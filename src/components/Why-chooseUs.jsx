@@ -1,9 +1,9 @@
 export default function WhyUs() {
   const chosen = [
-    { img: "/Icons/Icon-1.svg", head: "Lorem Ipsum amid", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod" },
-    { img: "/Icons/Icon-22.svg", head: "Lorem Ipsum amid", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod" },
-    { img: "/Icons/Icon-3.svg", head: "Lorem Ipsum amid", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod" },
-    { img: "/Icons/Icon-4.svg", head: "Lorem Ipsum amid", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod" },
+    { img: "/Icons/Icon-1.svg", head: "Personalized Programs", text: "Workouts tailored to your body, your goals, and your lifestyle." },
+    { img: "/Icons/Icon-22.svg", head: "Expert Guidance", text: "Certified trainers with real experience and proven results." },
+    { img: "/Icons/Icon-3.svg", head: "Train Anywhere", text: "Exclusive programs for both home and gym — no excuses." },
+    { img: "/Icons/Icon-4.svg", head: "Community Support", text: "Stay motivated with a growing team of like-minded members." },
   ];
 
 
@@ -51,7 +51,7 @@ export default function WhyUs() {
               max-[1024px]:text-[16px] max-[640px]:text-[14px]
             "
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            Your fitness journey deserves more than just workouts — it deserves results.
           </p>
         </div>
 

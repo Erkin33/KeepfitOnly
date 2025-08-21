@@ -44,12 +44,12 @@ export default function ContactUs() {
                 max-[480px]:text-[18px]
               "
             >
-              Call Us Now
+              Have Questions?
             </p>
 
             {/* кликабельный номер */}
             <a
-              href="#"
+              href="https://t.me/Erkin_44"
               className="
                 text-white leading-[110%] text-[32px] font-bold
                 max-[1024px]:text-[28px]
@@ -60,7 +60,7 @@ export default function ContactUs() {
               "
               aria-label="Call us now at +91 82000-60000"
             >
-              +91 82000-60000
+              Click HERE!
             </a>
           </div>
         </div>
